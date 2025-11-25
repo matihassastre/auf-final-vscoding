@@ -1,0 +1,11 @@
+aiohttp
+beautifulsoup4
+fastapi
+html5lib
+lxml
+pandas
+requests
+selenium
+uvicorn[standard]
+webdriver-manager
+scikit-learn

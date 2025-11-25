@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+*.log
+*.cache
+data/*
+!data/standings_uruguay_sample.csv
+data_uruguay/
+
+/src/*.egg-info/
